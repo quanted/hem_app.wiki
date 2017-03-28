@@ -3,6 +3,7 @@
 3. In GitHub on the code tab switch to the dev branch and create a new branch. Use a name that describes the issue that you are going to work on.
 4. In PyCharm >> VCS >> Git >> [Fetch](https://git-scm.com/docs/git-fetch) to get the branch from GitHub that you just created.
 5. Switch to the new issue branch you created.
+   a.  Checkout as new local branch.
 6. Run the test suite.
 7. Write a test(s) for the issue you are about to code up.
 8. Write code to make the test(s) pass.
