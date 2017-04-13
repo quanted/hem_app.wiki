@@ -4,6 +4,6 @@ HEM databases are housed on amad5.rtpnc.epa.gov in MySQL DMBS. The databases are
 
 To connect:
 
-`hostname: amad5.rtpnc.epa.gov`  
+`hostname: darwin.rtpnc.epa.gov`  
 `port: 3306`  
 `username: <your lan id>`
